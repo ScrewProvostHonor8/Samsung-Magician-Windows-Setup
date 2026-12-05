@@ -1,0 +1,21 @@
+{
+  "repo": "samsung-magician-windows-setup",
+  "product": "Samsung Magician",
+  "kind": "utility",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-139",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "samsung-magician",
+    "samsung-magician-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Samsung Magician Windows Setup"
+}
